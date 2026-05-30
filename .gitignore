@@ -1,0 +1,9 @@
+.env
+.claude/
+temp/
+__pycache__/
+*.pyc
+*.pptx
+*.docx
+*:Zone.Identifier
+~$*

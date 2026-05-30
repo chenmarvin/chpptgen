@@ -1,0 +1,4 @@
+PPT generation sequence:
+1) 將週報放入此處
+2) 執行: $ python3 chpptbuilder.py
+3) 讀APP的HELP
